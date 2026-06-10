@@ -1,0 +1,29 @@
+@DATABASE README.GUIDE
+@$VER: KGUIDE sample 0.1
+@NODE MAIN "KGUIDE Sample"
+
+# KGUIDE Sample
+
+This file is both a practical AmigaGuide-style test file and readable as plain text.
+
+- It contains AmigaGuide directives such as @DATABASE and @NODE.
+- It also contains Markdown-style headings and lists.
+- KGUIDE displays it as compact readable text.
+
+## Controls
+
+Use the on-screen buttons for Up, Down, PageUp, PageDown, Home and End.
+Keyboard shortcuts: k/j, b/space, g/G, q/Esc.
+
+## Design goal
+
+The viewer is intentionally small and direct:
+
+- one FASM source file
+- no C runtime
+- no GUI library
+- fixed-size text buffer
+- simple line table
+- plain text rendering through KolibriOS system calls
+
+@ENDNODE
